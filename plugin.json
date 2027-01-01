@@ -1,0 +1,15 @@
+{
+  "name": "miricanvas",
+  "displayName": "MiriCanvas",
+  "version": "0.1.0",
+  "author": "wsun1023",
+  "description": "Connect to MiriCanvas via its official MCP server to create, edit, and manage designs such as presentations, card news, posters, and thumbnails in your MiriCanvas workspace.",
+  "logo": "assets/logo.png",
+  "homepage": "https://www.miricanvas.com",
+  "repository": "https://github.com/wsun1023/antigravity-miricanvas-plugin",
+  "suggestedPrompts": [
+    "미리캔버스에서 신제품 출시 홍보 카드뉴스 5장 초안 만들어줘",
+    "미리캔버스 프레젠테이션으로 분기 실적 보고서 슬라이드 구성해줘",
+    "내 미리캔버스 워크스페이스의 최근 디자인 확인해줘"
+  ]
+}
